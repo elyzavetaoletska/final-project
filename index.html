@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elyzaveta Oletska - Final Project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="headline-container">
+        <h1>My Personal Journey: 2021-2026</h1>
+    </div>
+
+    <div class="description-container">
+        <p>This timeline reflects the most transformative years of my life, covering my travels, academic achievements, and personal growth. From exploring new cultures to starting my journey at university, each step has shaped who I am today.</p>
+        
+        <p>You can learn more about my current university here: 
+            <a href="https://auk.edu.ua/en/" target="_blank">American University Kyiv (AUK)</a>
+        </p>
+
+        <ul>
+            <li>International Travel & Family</li>
+            <li>Language Learning (Polish & English)</li>
+            <li>Academic Excellence at AUK</li>
+        </ul>
+
+        <p class="instructions"><i>Use the slider below to scroll through the timeline of my life. Move it from left to right to see how my story unfolds.</i></p>
+    </div>
+
+    <div class="timeline-container">
+        <input type="range" id="timeline-slider" min="0" max="5" value="0" step="1">
+        
+        <div id="scene-display">
+            <p id="scene-date"><i>2021</i></p>
+            <h2 id="scene-headline">Exploring the World</h2>
+            <img id="scene-image" src="image1.jpg" alt="Timeline Event">
+            <p id="scene-description">I explored the world together with my family, discovering new places and making unforgettable memories.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
